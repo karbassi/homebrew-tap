@@ -5,7 +5,7 @@ cask "sorl" do
   url "https://github.com/karbassi/sorl/releases/download/v#{version}/Sorl.zip"
   name "Sorl"
   desc "Menu bar YouTube audio player that resumes long mixes"
-  homepage "https://github.com/karbassi/sorl"
+  homepage "https://sorl.karbassi.com/"
 
   depends_on formula: "yt-dlp"
   depends_on macos: :sequoia
