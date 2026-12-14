@@ -1,6 +1,6 @@
 cask "sorl" do
-  version "1.11.0"
-  sha256 "be95da3f5f8328e8efce4907c9060a159a1aa5c8b694bbdf1af26096de0eb078"
+  version "1.11.1"
+  sha256 "821400561d52018a9f0cd6cace40e14c1d3064351d0fe1d9941315dd341820ab"
 
   url "https://github.com/karbassi/sorl/releases/download/v#{version}/Sorl.zip"
   name "Sorl"
