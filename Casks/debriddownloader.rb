@@ -1,6 +1,6 @@
 cask "debriddownloader" do
-  version "1.9.0"
-  sha256 "991d154e837a7ab9a5c14c3bc5b0861990ed6d16534c064df993fcf2dff5cb67"
+  version "1.10.0"
+  sha256 "c09157e2f870a095d536273635a84141c7b8b3edf84ab1f882199abe4ff33bc6"
 
   url "https://github.com/CasaVargas/DebridDownloader/releases/download/v#{version}/DebridDownloader_#{version}_aarch64.dmg"
   name "DebridDownloader"
